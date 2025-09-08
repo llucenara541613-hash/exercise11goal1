@@ -1,0 +1,24 @@
+p {
+    color: white;
+}
+.red {
+    text-emphasis-color: white;
+    display: inline-block;
+    background-color: red;
+    height: 500px;
+    width: 500px;
+}
+.green {
+    text-emphasis-color: white;
+    display: inline-block;
+    background-color: green;
+    height: 500px;
+    width: 500px;
+}
+.blue {
+    text-emphasis-color: white;
+    display: inline-block;
+    background-color: rgb(7, 93, 197);
+    height: 500px;
+    width: 500px;
+}
